@@ -2,12 +2,6 @@
 
 <h1 align="center">Hi, I'm Gokula Kannan R 👋</h1>
 
-<!-- Roles with animated typing effect -->
-<p align="center">
-  <a href="https://github.com/gokul-rm">
-    <img src="https://readme-typing-svg.herokuapp.com?size=24&color=00C4FF&center=true&vCenter=true&width=500&lines=💻+Web+Developer;⚡+Embedded+Systems+Learner;🔬+VLSI+Enthusiast" alt="Typing Roles">
-  </a>
-</p>
 
 ---
 
