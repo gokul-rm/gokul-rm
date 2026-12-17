@@ -1,83 +1,25 @@
-<!-- Gokula Kannan R | GitHub Profile README -->
+# Hi, I’m Gokula Kannan R 👋
 
-<h1 align="center">Hi, I'm Gokula Kannan R 👋</h1>
+I build web apps with **React and Java** and design circuit boards in **KiCad**. I like making it easier to see what’s happening inside a system, from the way a search algorithm narrows its range to the way a sensor reading triggers an air purifier.
 
+[LinkedIn](https://www.linkedin.com/in/gokulakannan-r-583b34281/) · [LeetCode](https://leetcode.com/u/Gokul__r/) · [Email](mailto:gokul567gd@gmail.com)
 
----
+## What I’m building
 
-## 🚀 About Me
-- 🌱 Currently exploring **VLSI Design** and **Advanced Embedded Systems**  
-- 💻 Skilled in both **Web Development** & **Low-level Programming**  
-- 🔭 Interested in **projects that combine hardware + software**  
-- 📫 Reach me at: **gokul567gd@gmail.com**  
-- 🌐 Connect on [LinkedIn](https://www.linkedin.com/in/gokulakannan-r-583b34281/)  
+### [CodePath](https://github.com/gokul-rm/CodePath) · Interview practice and code visualisation
 
----
+I built CodePath to bring my daily LeetCode practice, spaced review and mock interviews into one place. In **Code Space**, you can paste a supported Java or JavaScript function, change its inputs and step through the execution. Try binary search and watch which values get ruled out after each comparison.
 
-## 🧰 Skills
+`React` `Tailwind CSS` `Spring Boot` `MySQL`
 
-### 🔹 Skills
-<p>
-  <img src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" />
-</p>
+## More projects
 
-### 🔹 Hardware
-<p>
-  <img src="https://img.shields.io/badge/Embedded%20Systems-blue?logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32-orange?logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/VLSI-6A1B9A?logo=semiconductor&logoColor=white" />
-</p>
+| Project | What it does |
+| --- | --- |
+| [ViewMe](https://github.com/gokul-rm/ViewMe) | Takes a GitHub repository URL and shows contributors, recent issues and activity in a React dashboard backed by Express and MySQL. |
+| [Indoor air purifier PCB](https://github.com/gokul-rm/PCB-for-IoT-enabled-Indoor-Air-Purification-System) | Connects air quality sensors to a microcontroller so the purifier can respond to changes in indoor air quality. |
+| [Power and sensor circuits](https://github.com/gokul-rm/PCB) | Collects my KiCad designs for buck and boost converters, voltage regulators and sensor modules. |
 
----
+## What I’m learning
 
-## 📊 GitHub Stats
-<p align="center">
-  <a href="https://github.com/gokul-rm">
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=gokul-rm&show_icons=true&count_private=true&theme=radical" />
-  </a>
-  <a href="https://github.com/gokul-rm">
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokul-rm&layout=compact&theme=radical" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/gokul-rm">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=gokul-rm&theme=radical" />
-  </a>
-</p>
-
----
-
-## 🏆 Achievements
-
-- 🔥 Active on **LeetCode**  
-  <p align="center">
-    <a href="https://leetcode.com/u/Gokul__r/">
-      <img src="https://leetcard.jacoblin.cool/Gokul__r?ext=heatmap" alt="LeetCode Stats" />
-    </a>
-  </p>
-
-- 👀 Profile Views  
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=gokul-rm&style=for-the-badge&color=blue" />
-  </p>
-
----
-
-## 🔗 Connect With Me
-- 📧 Email: **gokul567gd@gmail.com**  
-- 💼 LinkedIn: [Click here](https://www.linkedin.com/in/gokulakannan-r-583b34281/)  
-- 🖥️ GitHub: [Click to view](https://github.com/gokul-rm)  
-- 🧑‍💻 LeetCode: [Gokul__r](https://leetcode.com/u/Gokul__r/)  
-
----
-
-<sub>✨ Always learning, building, and sharing. Let’s connect & collaborate!</sub>
+I’m exploring **VLSI design** and **embedded systems** with ESP32 and Arduino. I also keep my [LeetCode solutions](https://github.com/gokul-rm/leetCode) organised by topic, from arrays and linked lists to graphs and dynamic programming.
